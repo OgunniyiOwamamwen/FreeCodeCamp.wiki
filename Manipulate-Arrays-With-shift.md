@@ -12,8 +12,9 @@ var myArray = [["dog", 3]];
 var removedFromMyArray = ["John", 23];
 
 
-????????????????????
 
+QUESTION
+////////
 pop() always removes the last element of an array. What if you want to remove the first?
 
 That's where .shift() comes in. It works just like .pop(), except it removes the first element instead of the last.
